@@ -15,10 +15,7 @@ An open-source Android application natively built for performance and immersive 
 
 ## Get Started
 
-- Official Website: https://airflix.isbest.org
-- Download APK: https://github.com/d0x-dev/AirFlix/releases/latest
-- AirFlix Desktop: https://github.com/d0x-dev/AirFlix-Desktop
-- Provider Guide: https://airflix.isbest.org/guide/adding-providers
+- Official Website: https://airflix-app.vercel.app/
 
 ## Build from Source
 
