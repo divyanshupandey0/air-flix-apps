@@ -155,25 +155,6 @@ Follow these steps to install AirFlix on your Android device:
    - Tap **Install**, wait for installation to complete, and open **AirFlix** from your app drawer.
 
 ---
-
-## 📊 Download Statistics
-
-The table below reflects **actual GitHub release APK download counts** recorded on [GitHub Releases](https://github.com/divyanshupandey0/air-flix-apps/releases) (as of January 2, 2027).
-
-> **Note:** These numbers represent **APK file downloads** from GitHub Releases, **not** active app installs. Verified active installation counts are not tracked.
-
-| Release Tag | APK File | GitHub Downloads |
-|---|---|---|
-| [`v1.0.8`](https://github.com/divyanshupandey0/air-flix-apps/releases/tag/v1.0.8) | `AirFlix.apk` | 2 |
-| [`1.07`](https://github.com/divyanshupandey0/air-flix-apps/releases/tag/1.07) | `AirFlix.1.0.7.apk` | 2 |
-| [`1.06`](https://github.com/divyanshupandey0/air-flix-apps/releases/tag/1.06) | `AirFlix.1.0.6.apk` | 2 |
-| [`1.0.5`](https://github.com/divyanshupandey0/air-flix-apps/releases/tag/1.0.5) | `AirFlix.1.0.5.apk` | 0 |
-| [`1.0.4`](https://github.com/divyanshupandey0/air-flix-apps/releases/tag/1.0.4) | `AirFlix-v1.0.4.apk` | 2 |
-| [`1.0.3`](https://github.com/divyanshupandey0/air-flix-apps/releases/tag/1.0.3) | `AirFlix-v1.0.3.apk` | 1 |
-| [`1.0.2`](https://github.com/divyanshupandey0/air-flix-apps/releases/tag/1.0.2) | `AirFlix-v1.0.2.apk` | 3 |
-| [`1.0.1`](https://github.com/divyanshupandey0/air-flix-apps/releases/tag/1.0.1) | `AirFlix-v1.0.1.apk` | 3 |
-| **Total** | **All Releases** | **15 downloads** |
-
 ---
 
 ## 🏗️ App Architecture
