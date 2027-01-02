@@ -1,64 +1,65 @@
 
 <div align="center">
 
-<img src="docs/images/airflix-logo.webp" alt="AirFlix Logo" width="180"/>
+<img src="docs/images/airflix-logo.webp" alt="AirFlix Logo" width="180">
 
 # AIRFLIX
 
 ### Your Entertainment. Your Experience.
 
-**A Native Android Media Discovery and Playback Application**
+**A Modern Android Media Discovery & Playback Application**
 
 ![Android](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android)
-![Kotlin](https://img.shields.io/badge/Kotlin-2.x-7F52FF?style=for-the-badge&logo=kotlin)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin)
 ![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose)
+![Latest Release](https://img.shields.io/github/v/release/d0x-dev/AirFlix?style=for-the-badge&logo=github)
 ![GitHub Stars](https://img.shields.io/github/stars/d0x-dev/AirFlix?style=for-the-badge&logo=github)
 
-[Download APK](https://github.com/d0x-dev/AirFlix/releases/latest) ·
-[Source Code](https://github.com/d0x-dev/AirFlix) ·
+[Download APK](https://github.com/d0x-dev/AirFlix/releases/latest) •
+[Source Code](https://github.com/d0x-dev/AirFlix) •
 [Report Issue](https://github.com/d0x-dev/AirFlix/issues)
 
 </div>
 
 ---
 
-## About AirFlix
+## 🎬 About AirFlix
 
-AirFlix is a modern Android application built using Kotlin and Jetpack Compose.
+AirFlix is a modern Android application developed with Kotlin and Jetpack Compose.
 
 It brings media discovery, movies, TV shows, IPTV, playback and library management together in one application.
 
-AirFlix aims to provide a smooth, user-friendly and modern entertainment experience.
+AirFlix focuses on delivering a smooth, modern and user-friendly entertainment experience.
 
-## Screenshots
+## 📱 App Screenshots
 
 <div align="center">
 
-### Home Screen
+### 🏠 Home Screen
 
-<img src="docs/images/home-screen.jpg" width="280" alt="AirFlix Home Screen"/>
+<img src="docs/images/home-screen.jpg" alt="AirFlix Home Screen" width="280">
 
-### Search Screen
+### 🔍 Search Screen
 
-<img src="docs/images/search-screen.jpg" width="280" alt="AirFlix Search Screen"/>
+<img src="docs/images/search-screen.jpg" alt="AirFlix Search Screen" width="280">
 
-### Live TV
+### 📺 Live TV
 
-<img src="docs/images/live-tv-screen.jpg" width="280" alt="AirFlix Live TV Screen"/>
+<img src="docs/images/live-tv-screen.jpg" alt="AirFlix Live TV" width="280">
 
-### Library
+### 📚 Library
 
-<img src="docs/images/library-screen.jpg" width="280" alt="AirFlix Library Screen"/>
+<img src="docs/images/library-screen.jpg" alt="AirFlix Library" width="280">
 
-### Settings
+### ⚙️ Settings
 
-<img src="docs/images/settings-screen.jpg" width="280" alt="AirFlix Settings Screen"/>
+<img src="docs/images/settings-screen.jpg" alt="AirFlix Settings" width="280">
 
 </div>
 
-## Features
+## ✨ Features
 
-- Modern and clean Android interface.
+- Modern Android interface.
 - Movie and TV show discovery.
 - Search functionality.
 - Media catalog browsing.
@@ -68,16 +69,16 @@ AirFlix aims to provide a smooth, user-friendly and modern entertainment experie
 - Download management.
 - Watchlist and playback progress.
 - Provider management.
-- External playback and subtitle support.
+- External playback and subtitles.
 - Google Cast integration.
 - App update functionality.
-- Personalization and settings.
+- Settings and personalization.
 
-Feature availability depends on the configured providers and supported services.
+*Feature availability depends on configured providers and supported services.*
 
-## Technology Stack
+## 🛠️ Technology Stack
 
-| Technology | Usage |
+| Technology | Purpose |
 |---|---|
 | Kotlin | Main programming language |
 | Jetpack Compose | Modern UI |
@@ -85,7 +86,7 @@ Feature availability depends on the configured providers and supported services.
 | Android SDK | Android platform |
 | Gradle Kotlin DSL | Build system |
 | AndroidX Media3 | Video playback |
-| Coil | Image loading |
+| Coil Compose | Image loading |
 | OkHttp | Networking |
 | WorkManager | Background tasks |
 | Google Cast | Casting support |
@@ -96,20 +97,20 @@ Feature availability depends on the configured providers and supported services.
 - Android Studio
 - JDK 17
 - Android SDK 35
-- Kotlin
-- Gradle
+- Git
+- Compatible Gradle environment
 
-## Installation
+## 📥 Installation
 
-### Download APK
+### Option 1: Download APK
 
 1. Visit the AirFlix Releases page.
 2. Download the latest APK.
 3. Open the downloaded APK.
 4. Allow installation from unknown sources if Android requests it.
-5. Install and enjoy AirFlix.
+5. Install and enjoy AirFlix!
 
-### Build From Source
+### Option 2: Build From Source
 
 Clone the repository:
 
@@ -136,41 +137,40 @@ APK output:
 app/build/outputs/apk/debug/app-debug.apk
 ```
 
-## Download AirFlix
+## 📦 Download AirFlix
 
 <div align="center">
 
 <a href="https://github.com/d0x-dev/AirFlix/releases/latest">
 
-<img src="https://img.shields.io/badge/DOWNLOAD-LATEST%20APK-2ea44f?style=for-the-badge&logo=android" alt="Download APK"/>
+<img src="https://img.shields.io/badge/DOWNLOAD-LATEST%20APK-2ea44f?style=for-the-badge&logo=android" alt="Download AirFlix APK">
 
 </a>
 
-**Version:** 1.2.0 (inspected source snapshot)
+**Version in inspected source snapshot: 1.2.0**
 
 </div>
 
-Get the latest available release from GitHub.
+Get the latest available version from GitHub Releases.
 
-## Community & Downloads
+## 📊 Community & Downloads
 
-We appreciate everyone who supports AirFlix.
+AirFlix is growing with the support of its users.
 
-You can support the project by:
+You can help the project grow by:
 
-- Using the application.
-- Sharing AirFlix with others.
+- Using AirFlix.
+- Sharing the application.
 - Reporting bugs.
 - Suggesting improvements.
 - Supporting development.
 
+[GitHub Stars](https://github.com/d0x-dev/AirFlix/stargazers) •
 [GitHub Releases](https://github.com/d0x-dev/AirFlix/releases)
 
-[GitHub Stars](https://github.com/d0x-dev/AirFlix/stargazers)
+*Verified installation statistics are not currently available. Actual figures will be added when a reliable source is available.*
 
-*Verified install statistics are not currently available. We will display actual numbers when a reliable source is available.*
-
-## Project Architecture
+## 🏗️ Project Architecture
 
 ```text
 AirFlix
@@ -196,9 +196,7 @@ AirFlix
     └── Legacy Providers
 ```
 
-The application uses Jetpack Compose for its interface and Kotlin-based components for backend functionality.
-
-## Project Folder Structure
+## 📂 Project Folder Structure
 
 ```text
 AirFlix/
@@ -234,9 +232,7 @@ AirFlix/
 └── README.md
 ```
 
-## Permissions
-
-AirFlix declares Android permissions for supported application functionality.
+## 🔐 Permissions
 
 | Permission | Purpose |
 |---|---|
@@ -247,9 +243,9 @@ AirFlix declares Android permissions for supported application functionality.
 | FOREGROUND_SERVICE_MEDIA_PLAYBACK | Media playback |
 | REQUEST_INSTALL_PACKAGES | App update installation |
 
-Actual permission availability depends on the Android version and user settings.
+Actual permission behavior depends on Android version and user settings.
 
-## API & Data Source Credits
+## 🌐 API & Data Source Credits
 
 AirFlix references or integrates with the following services:
 
@@ -263,19 +259,19 @@ AirFlix may also support custom providers and IPTV playlists.
 
 All third-party services belong to their respective owners. Their inclusion does not imply endorsement or affiliation.
 
-## Privacy Policy
+## 🔒 Privacy Policy
 
 AirFlix may communicate with external services and user-configured providers to provide application functionality.
 
-The application source includes network-related functionality and local settings.
+The application includes network-related functionality and locally stored settings.
 
-Users should review the privacy practices of any third-party providers they configure.
+Users should review the privacy practices of third-party providers they configure.
 
-A complete verified privacy policy should be published separately after reviewing all data collection, analytics and third-party integrations.
+A complete privacy policy should be published separately after verifying all data collection, analytics and third-party integrations.
 
 For privacy-related questions, contact the project maintainer through GitHub Issues.
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 AirFlix is a media discovery and playback application.
 
@@ -285,7 +281,7 @@ Users are responsible for ensuring that their use of third-party sources complie
 
 AirFlix is not affiliated with or endorsed by third-party services unless explicitly stated.
 
-## License & Copyright
+## 📜 License & Copyright
 
 Please read the existing [LICENSE](LICENSE) file before using, modifying or distributing this project.
 
@@ -293,27 +289,27 @@ The supplied repository license identifies **d0x-dev** as the primary copyright 
 
 Existing copyright notices and third-party attributions must remain intact.
 
-The Ayush / AYUSH TECH details below are additional developer and documentation credits and do not replace the original copyright ownership.
+Ayush / AYUSH TECH is presented as an additional developer and documentation identity. This does not replace the original copyright ownership.
 
-## Founder & Developer
+## 👨‍💻 Founder & Developer
 
 <div align="center">
 
-### AYUSH TECH
+# AYUSH TECH
 
-**Ayush**
+### Ayush
 
-Founder & Developer · Independent Developer · Digital Creator
+**Founder & Developer | Independent Developer | Digital Creator**
 
-Passionate about Android development, AI-powered applications, automation and innovative digital experiences.
+Passionate about Android development, Artificial Intelligence, automation and innovative digital experiences.
 
 Creator of MAX AI and developer of AirFlix.
 
-Building useful digital products and supporting free applications for everyone.
+Building useful digital products and supporting free applications.
 
 </div>
 
-## Support the Developer ☕
+## ☕ Support the Developer
 
 Love AirFlix? Help support the development and maintenance of free applications.
 
@@ -323,15 +319,15 @@ Your support motivates us to improve existing projects, explore new technologies
 
 <a href="https://buymeacoffee.com/divyanshu007">
 
-<img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support%20the%20Developer-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee"/>
+<img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support%20the%20Developer-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee">
 
 </a>
 
-<br/><br/>
+<br><br>
 
-### Scan to Support ❤️
+### ❤️ Scan to Support
 
-<img src="docs/images/buymeacoffee-qr.png" width="190" alt="Buy Me a Coffee QR Code"/>
+<img src="docs/images/buymeacoffee-qr.png" alt="Buy Me a Coffee QR Code" width="200">
 
 [buymeacoffee.com/divyanshu007](https://buymeacoffee.com/divyanshu007)
 
@@ -339,26 +335,26 @@ Your support motivates us to improve existing projects, explore new technologies
 
 </div>
 
-## Contact & Community
+## 📞 Contact & Community
 
 - **GitHub Repository:** https://github.com/d0x-dev/AirFlix
-- **Issues:** https://github.com/d0x-dev/AirFlix/issues
-- **Releases:** https://github.com/d0x-dev/AirFlix/releases
+- **GitHub Issues:** https://github.com/d0x-dev/AirFlix/issues
+- **Latest Releases:** https://github.com/d0x-dev/AirFlix/releases
 - **Developer:** Ayush | AYUSH TECH
 - **Support:** https://buymeacoffee.com/divyanshu007
 
-Official social media and direct contact details can be added when available.
+Official social media and direct contact links can be added when available.
 
 ---
 
 <div align="center">
 
-### Thank You for Supporting AirFlix! ❤️
+### ❤️ Thank You for Supporting AirFlix!
 
 Made with passion for technology and innovation.
 
-**AIRFLIX · AYUSH TECH**
+**AIRFLIX | AYUSH TECH**
 
-[Back to Top](#airflix)
+[⬆ Back to Top](#airflix)
 
 </div>
